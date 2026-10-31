@@ -1,5 +1,7 @@
 # JARVIS Voice Assistant (this readme is outdated)
 
+> **JARVIS by stella — направление macOS.** Стек собственной версии, план перехода и проверка окружения: [README-STELLA.md](README-STELLA.md). Нативная версия пока находится на этапе проектирования; ниже сохранена документация исходного проекта.
+
 ![We are NOT limited by the technology of our time!](poster.jpg)
 
 `Jarvis` - is a voice assistant made as an experiment using neural networks for things like **STT/TTS/Wake Word/NLU** etc.

@@ -53,3 +53,16 @@ tree.txt
 
 # Ignore AI models
 /resources/models/*
+
+# Native macOS development (keep Package.resolved for reproducible app builds)
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+/.toolchain/
+/macos/Models/
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
